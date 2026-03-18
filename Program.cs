@@ -10,6 +10,7 @@ namespace githubExample
     {
         static void Main(string[] args)
         {
+            Console.WriteLine();
         }
     }
 }
